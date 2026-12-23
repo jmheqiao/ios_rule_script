@@ -1,0 +1,14 @@
+# 走香港节点
+DOMAIN-SUFFIX,mytvsuper.com          # www / user-api / content-api / rapi / promocms / promo
+DOMAIN,id.tvb.com
+DOMAIN,auth.tvb.com
+DOMAIN,www.tvb.com
+DOMAIN-SUFFIX,drm.tvb.com            # 官方 App 的 DRM 授权，建议也走香港
+DOMAIN,mspr-mytvsuper.tvb.com
+DOMAIN-SUFFIX,mytvsuper.com 下的 auth 已含 auth.mytvsuper.com
+
+# 播放 CDN（直连，不要代理）
+# hk4-edge46-1.edgeware.tvb.com
+# prd-vcache.edge-global.akamai.tvb.com
+# mcdn*.news.vip.hk4.tvb.com
+# *.livednow.com
