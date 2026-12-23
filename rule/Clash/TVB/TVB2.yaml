@@ -1,14 +1,10 @@
-# 走香港节点
-DOMAIN-SUFFIX,mytvsuper.com          # www / user-api / content-api / rapi / promocms / promo
+# NAME: TVB2
+# 用途：myTV SUPER 认证 / API / DRM 域名（走代理组），播放 CDN 不在此列表
+# 说明：mihomo classical 规则行不支持行内 # 注释，规则后不要再写注释；
+#       无 payload: 头的纯文本列表会被当作 text rule 解析，每行必须是 TYPE,PAYLOAD
+DOMAIN-SUFFIX,mytvsuper.com
 DOMAIN,id.tvb.com
 DOMAIN,auth.tvb.com
 DOMAIN,www.tvb.com
-DOMAIN-SUFFIX,drm.tvb.com            # 官方 App 的 DRM 授权，建议也走香港
+DOMAIN-SUFFIX,drm.tvb.com
 DOMAIN,mspr-mytvsuper.tvb.com
-DOMAIN-SUFFIX,mytvsuper.com 下的 auth 已含 auth.mytvsuper.com
-
-# 播放 CDN（直连，不要代理）
-# hk4-edge46-1.edgeware.tvb.com
-# prd-vcache.edge-global.akamai.tvb.com
-# mcdn*.news.vip.hk4.tvb.com
-# *.livednow.com
